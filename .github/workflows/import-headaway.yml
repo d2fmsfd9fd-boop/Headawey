@@ -1,0 +1,37 @@
+name: Import Headaway source
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-headaway.yml']
+permissions:
+  contents: write
+jobs:
+  unpack:
+    if: github.run_number == 1 && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify the original archive and import 167 files
+        run: |
+          set -eu
+          echo 'ab8c8d04eddc812413a449ce56e08c9255dc4bd4aa3c29b4601503be41da8bf5  Headaway-source.zip' | sha256sum -c -
+          python3 - <<'PY'
+          import pathlib, zipfile, subprocess
+          with zipfile.ZipFile('Headaway-source.zip') as archive:
+              names = archive.namelist()
+              assert len(set(names)) == len(names) == 167
+              for name in names:
+                  p = pathlib.Path(name)
+                  assert not p.is_absolute() and not p.exists()
+                  assert not {'.git','.github','..'}.intersection(p.parts)
+              archive.extractall()
+              subprocess.run(['git','add','-f','--',*names], check=True)
+              for name in names:
+                  assert subprocess.check_output(['git','show',':'+name]) == archive.read(name)
+          PY
+          git rm Headaway-source.zip
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Restore all 167 original Headaway files and directory structure'
+          git push origin HEAD:main
