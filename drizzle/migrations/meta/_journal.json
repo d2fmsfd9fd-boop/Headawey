@@ -1,0 +1,83 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1798257344596,
+      "tag": "0000_accounts_profiles_and_admin_role",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1798258862907,
+      "tag": "0001_student_dossiers_and_content_items",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1798259003759,
+      "tag": "0002_dossier_documents_storage_policies",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1798289966539,
+      "tag": "0003_security_hardening",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1798306625682,
+      "tag": "0004_stop_automatic_admin_grant",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1798307525413,
+      "tag": "0005_student_tool_documents",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1798319663348,
+      "tag": "0006_editable_mission_templates",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1798319788977,
+      "tag": "0007_personalized_student_journeys",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1798319870809,
+      "tag": "0008_serialize_journey_conversations",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1798319946268,
+      "tag": "0009_mission_document_reviews",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1798329999158,
+      "tag": "0010_personalized_journey_progress",
+      "breakpoints": true
+    }
+  ]
+}

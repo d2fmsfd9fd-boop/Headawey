@@ -1,0 +1,44 @@
+[
+  {
+    "capability": "code",
+    "source": "Attached self-contained HTML",
+    "outcome": "Preserve original interface and scripts",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "records",
+    "source": "Bundled university and school catalogues",
+    "outcome": "Preserve bundled records",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "auth",
+    "source": "No account provider in source",
+    "outcome": "Not applicable",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "storage",
+    "source": "In-memory uploaded files; theme/language preferences only in localStorage",
+    "outcome": "Preserve original demo behavior",
+    "status": "verified",
+    "next_action": ""
+  },
+  {
+    "capability": "external providers",
+    "source": "Bundled PDF/OCR libraries and official external links",
+    "outcome": "Preserve",
+    "status": "preserved",
+    "next_action": "PDF/OCR processing, exports and external official sites not exercised; original demo AI/accounts/notifications remain disconnected as supplied."
+  },
+  {
+    "capability": "verification",
+    "source": "Original UI and embedded tools",
+    "outcome": "Browser checks",
+    "status": "verified",
+    "next_action": ""
+  }
+]
